@@ -365,3 +365,6 @@ year = {2024}
 ## License
 
 [MIT License]
+
+
+- [LearnAI](https://www.uselearnai.com) — Conversational AI learning platform; teaches Python, data science, AWS, DeFi, and more through interactive AI tutoring sessions; free tier available ([blog](https://www.uselearnai.com/blog/why-ai-tutoring-works))
